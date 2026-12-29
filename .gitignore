@@ -1,0 +1,8 @@
+.lake/
+tuza_circulant
+sa_hunt
+src/tuza_circulant
+src/sa_hunt
+__pycache__/
+*.pyc
+*.txt

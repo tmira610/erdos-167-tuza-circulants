@@ -1,0 +1,6 @@
+name = "MathLab"
+version = "0.1.0"
+defaultTargets = ["MathLab"]
+
+[[lean_lib]]
+name = "MathLab"
